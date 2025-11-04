@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Smart Expense Tracker</h1>
+
+    <div class="balance-section">
+      <div class="card income">
+        <h3>Total Income</h3>
+        <p id="income">₹0</p>
+      </div>
+      <div class="card expense">
+        <h3>Total Expense</h3>
+        <p id="expense">₹0</p>
+      </div>
+      <div class="card balance">
+        <h3>Balance</h3>
+        <p id="balance">₹0</p>
+      </div>
+    </div>
+
+    <form id="transactionForm">
+      <input type="text" id="description" placeholder="Description" required />
+      <input type="number" id="amount" placeholder="Amount" required />
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <select id="category">
+        <option value="Salary">Salary</option>
+        <option value="Food">Food</option>
+        <option value="Rent">Rent</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Other">Other</option>
+      </select>
+      <button type="submit">Add Transaction</button>
+    </form>
+
+    <h2>📋 Transaction History</h2>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Type</th>
+            <th>Category</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="transactionList"></tbody>
+      </table>
+    </div>
+
+    <h2>📊 Financial Overview</h2>
+    <canvas id="chart" width="400" height="200"></canvas>
+  </div>
+
+  <footer>
+    <p>© 2025 | Built by <b>Your Name</b> | HTML • CSS • JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
